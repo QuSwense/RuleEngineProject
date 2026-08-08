@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/RuleEngine.Samples.Console/RuleEngine.Samples.Console.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/RuleEngine.Core/RuleEngine.Core.csproj" />
+    <Project Path="src/RuleEngine.Data/RuleEngine.Data.csproj" />
+  </Folder>
+</Solution>
